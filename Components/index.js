@@ -17,12 +17,12 @@ import RoadMap from './RoadMap';
 import Vercel from "./Vercel";
 //import BTCUSDTPricing from "./BTCUSDTPricing";
 import Tier from "./Tier";
- import TeamMember from "./TeamMember";
- import Robot from "./Robot";
- import ClaimVesting from "./ClaimVesting";
- import Telegram from "./Telegram";
- import CommunityMembers from "./CommunityMembers";
- import Karalama from "./Karalama";
+import TeamMember from "./TeamMember";
+import Robot from "./Robot";
+import ClaimVesting from "./ClaimVesting";
+import Telegram from "./Telegram";
+import CommunityMembers from "./CommunityMembers";
+import Karalama from "./Karalama";
 
  
 export {

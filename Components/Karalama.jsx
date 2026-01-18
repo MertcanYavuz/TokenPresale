@@ -37,7 +37,7 @@ const Title = styled.h1`
 const Karalama = () => {
   return (
     <Container>
-      <Title>Token Sale</Title>
+      <Title>Presale</Title>
     </Container>
   );
 }

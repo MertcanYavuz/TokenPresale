@@ -14,7 +14,7 @@ const Roadmap = () => {
           <p>Create Goat Coin</p>
           <p>Pre-Sale on own Website</p>
           <p>Pre-Sale on Pinksale</p>
-          <p className={styles.roadmapDate}>May 2024</p>
+          <p className={styles.roadmapDate}>May 2026</p>
         </div>
       </div>
       <div className={styles.roadmapStep}>
@@ -24,7 +24,7 @@ const Roadmap = () => {
           <p>DEX Listing, CEX Listing</p>
           <p>Great Community Building</p>
           <p>Marketing and Partnership Announcements</p>
-          <p className={styles.roadmapDate}>June 2024</p>
+          <p className={styles.roadmapDate}>June 2026</p>
         </div>
       </div>
       <div className={styles.roadmapStep}>
@@ -33,7 +33,7 @@ const Roadmap = () => {
           <p>Creation of AI-powered Algorithmic Trading bots</p>
           <p>Creation of Prospectors Staking program</p>
           <p>Trading Competitions</p>
-          <p className={styles.roadmapDate}>October 2025</p>
+          <p className={styles.roadmapDate}>October 2027</p>
         </div>
       </div>
       <div className={styles.roadmapStep}>
@@ -43,7 +43,7 @@ const Roadmap = () => {
           <p>Establishment of GOAT Foundation</p>
           <p>Establishing Representatives around the world</p>
           <p>Commercial Agreements</p>
-          <p className={styles.roadmapDate}>October 2026</p>
+          <p className={styles.roadmapDate}>October 2028</p>
         </div>
       </div>
     </div>
